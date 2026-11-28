@@ -13,7 +13,7 @@
       </array>
       <key>metadata</key>
       <dict>
-        <key>bundle-identifier</key><string>com.cd-rail.zhct</string>
+        <key>bundle-identifier</key><string>com.apps.epid</string>
         <key>bundle-version</key><string>1.0</string>
         <key>kind</key><string>software</string>
         <key>title</key><string>Bộ Lạc Gà</string>
